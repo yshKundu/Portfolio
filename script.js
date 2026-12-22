@@ -147,11 +147,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 7. Project Details Modal
   const PROJECTS = {
+    scraper: {
+      title: 'Scraper',
+      tag: 'Android App',
+      image: 'scraper.png',
+      alt: 'Scraper Android app home screen',
+      isApp: true,
+      description:
+        'A native Android app built with Kotlin that lets you search public Instagram usernames, browse profiles and media in a clean dark UI, and download posts or stories.',
+      highlights: [
+        'View public profiles, posts, reels, stories, and highlights in one place',
+        'Check the likers list on posts and download posts or stories to your phone',
+        'Recent searches history with live last scan speed and saved profile count',
+        'Smooth video playback with Jetpack Media3 (ExoPlayer) and custom animated splash screen'
+      ],
+      tech: ['Kotlin', 'XML', 'MVVM', 'StateFlow', 'Retrofit', 'Glide', 'ExoPlayer'],
+      liveUrl: null,
+      liveLabel: null,
+      githubUrl: 'https://github.com/13yashkundu/Scraper'
+    },
     weatherz: {
       title: 'Weatherz',
       tag: 'Web App',
       image: 'weather.png',
       alt: 'Weatherz Weather App interface',
+      isApp: false,
       description:
         'A weather dashboard built with vanilla HTML, CSS, and JavaScript that visualizes live atmospheric conditions in a clean interface.',
       highlights: [
@@ -160,15 +180,16 @@ document.addEventListener('DOMContentLoaded', () => {
         'Air Quality Index (AQI) monitoring and responsive mobile layout'
       ],
       tech: ['HTML', 'CSS', 'JavaScript'],
-      liveUrl: 'https://yshkundu.github.io/weatherZ-web/',
+      liveUrl: 'https://13yashkundu.github.io/weatherZ-web/',
       liveLabel: 'Live Demo',
-      githubUrl: 'https://github.com/yshKundu/weatherZ-web'
+      githubUrl: 'https://github.com/13yashkundu/weatherZ-web'
     },
     rajnibhasin: {
       title: 'Rajni Bhasin',
       tag: 'Client Project',
       image: 'rb.png',
       alt: 'Rajni Bhasin Career Guidance Platform',
+      isApp: false,
       description:
         'A production website crafted for a career guidance and counseling platform, focused on clarity, trust, and smooth navigation across devices.',
       highlights: [
@@ -201,6 +222,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     modalImg.src = data.image;
     modalImg.alt = data.alt;
+    modalImg.classList.toggle('modal-img--app', Boolean(data.isApp));
     modalTag.textContent = data.tag;
     modalTitle.textContent = data.title;
     modalDesc.textContent = data.description;
@@ -209,12 +231,16 @@ document.addEventListener('DOMContentLoaded', () => {
     modalTech.innerHTML = data.tech.map((t) => `<span class="tech-badge">${t}</span>`).join('');
 
     modalActions.innerHTML = `
-      <a href="${data.liveUrl}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-primary">
-        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> ${data.liveLabel}
-      </a>
+      ${
+        data.liveUrl
+          ? `<a href="${data.liveUrl}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-primary">
+               <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> ${data.liveLabel}
+             </a>`
+          : ''
+      }
       ${
         data.githubUrl
-          ? `<a href="${data.githubUrl}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn-secondary">
+          ? `<a href="${data.githubUrl}" target="_blank" rel="noopener noreferrer" class="project-btn ${data.liveUrl ? 'project-btn-secondary' : 'project-btn-primary'}">
                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
              </a>`
           : ''
