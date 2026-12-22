@@ -114,25 +114,24 @@
         </section>
 
         <!-- About -->
-        <!-- About -->
         <section id="about" class="section">
           <div class="container">
             <div class="section-heading reveal">
               <p class="section-kicker">About</p>
               <h3>A little about me</h3>
             </div>
-        
+
             <div class="about-panel reveal">
               <p>
                 I'm <strong>Yash Kundu</strong>, a developer currently focused exclusively on
                 <strong>Android app development</strong>.
               </p>
               <p>
-                While my earlier projects explored responsive web design,  right now I'm focusing on
+                While my earlier projects explored responsive web design, right now I'm focusing on
                 <strong>Kotlin</strong>, <strong>Java</strong>, and the Android ecosystem—building clean,
                 fast, and intuitive native mobile applications.
               </p>
-        
+
               <div class="about-highlights">
                 <div class="highlight-item">
                   <i class="fa-brands fa-android" aria-hidden="true"></i>
@@ -214,7 +213,46 @@
             </div>
 
             <div class="projects-grid reveal-stagger">
-              <!-- Project 1 -->
+              <!-- Project 1: Scraper (Android App) -->
+              <article class="project-card" data-project="scraper">
+                <button type="button" class="project-image-trigger" data-open-project="scraper"
+                  aria-label="Inspect Scraper Android app details">
+                  <div class="project-image project-image--app">
+                    <img src="scraper.png" alt="Scraper Android app interface" loading="lazy" decoding="async" />
+                    <span class="project-tag">Android App</span>
+                    <div class="project-overlay">
+                      <span class="project-overlay-text">
+                        View Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                      </span>
+                    </div>
+                  </div>
+                </button>
+
+                <div class="project-content">
+                  <h4>Scraper</h4>
+                  <p>A dark-themed Kotlin app to browse public Instagram profiles, stories, reels, posts, and download
+                    media directly.</p>
+
+                  <div class="tech-stack">
+                    <span class="tech-badge">Kotlin</span>
+                    <span class="tech-badge">MVVM</span>
+                    <span class="tech-badge">Retrofit</span>
+                    <span class="tech-badge">ExoPlayer</span>
+                  </div>
+
+                  <div class="project-actions">
+                    <button type="button" class="project-btn project-btn-primary" data-open-project="scraper">
+                      <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Details
+                    </button>
+                    <a href="https://github.com/13yashkundu/Scraper" target="_blank" rel="noopener noreferrer"
+                      class="project-btn project-btn-secondary">
+                      <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Project 2: Weatherz -->
               <article class="project-card" data-project="weatherz">
                 <button type="button" class="project-image-trigger" data-open-project="weatherz"
                   aria-label="Inspect Weatherz project details">
@@ -255,7 +293,7 @@
                 </div>
               </article>
 
-              <!-- Project 2 -->
+              <!-- Project 3: Rajni Bhasin -->
               <article class="project-card" data-project="rajnibhasin">
                 <button type="button" class="project-image-trigger" data-open-project="rajnibhasin"
                   aria-label="Inspect Rajni Bhasin project details">
