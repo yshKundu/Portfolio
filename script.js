@@ -207,6 +207,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const modal = document.getElementById('projectModal');
   const modalClose = document.getElementById('modalClose');
   const modalImg = document.getElementById('modalImg');
+  const modalMedia = document.getElementById('modalMedia');
+  const modalShotWrap = document.getElementById('modalShotWrap');
   const modalTag = document.getElementById('modalTag');
   const modalTitle = document.getElementById('modalTitle');
   const modalDesc = document.getElementById('modalDesc');
@@ -222,7 +224,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     modalImg.src = data.image;
     modalImg.alt = data.alt;
-    modalImg.classList.toggle('modal-img--app', Boolean(data.isApp));
+    modalImg.src = data.image;
+    modalImg.alt = data.alt;
+    modalMedia?.classList.toggle('modal-media--app', Boolean(data.isApp));
+    modalMedia?.style.setProperty('--app-bg', `url('${data.image}')`);
+    modalShotWrap?.classList.toggle('app-shot-crop', Boolean(data.isApp));
+    modalTag.textContent = data.tag;
     modalTag.textContent = data.tag;
     modalTitle.textContent = data.title;
     modalDesc.textContent = data.description;

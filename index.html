@@ -218,7 +218,9 @@
                 <button type="button" class="project-image-trigger" data-open-project="scraper"
                   aria-label="Inspect Scraper Android app details">
                   <div class="project-image project-image--app">
-                    <img src="scraper.png" alt="Scraper Android app interface" loading="lazy" decoding="async" />
+                    <div class="app-shot-crop">
+                      <img src="scraper.png" alt="Scraper Android app interface" loading="lazy" decoding="async" />
+                    </div>
                     <span class="project-tag">Android App</span>
                     <div class="project-overlay">
                       <span class="project-overlay-text">
@@ -486,8 +488,10 @@
       <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
       </button>
-      <div class="modal-media">
-        <img id="modalImg" src="" alt="" />
+      <div class="modal-media" id="modalMedia">
+        <div class="modal-shot-wrap" id="modalShotWrap">
+          <img id="modalImg" src="" alt="" />
+        </div>
         <span class="project-tag" id="modalTag"></span>
       </div>
       <div class="modal-body">
