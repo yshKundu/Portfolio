@@ -24,7 +24,7 @@ Open `index.html` in a browser to view the site locally or deploy to GitHub Page
 
 1. Clone the repo:
 
-   git clone https://github.com/13yashkundu/Portfolio.git
+   git clone https://github.com/yshKundu/Portfolio.git
 
 2. Open `index.html` in your browser.
 

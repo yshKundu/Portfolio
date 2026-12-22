@@ -160,9 +160,9 @@ document.addEventListener('DOMContentLoaded', () => {
         'Air Quality Index (AQI) monitoring and responsive mobile layout'
       ],
       tech: ['HTML', 'CSS', 'JavaScript'],
-      liveUrl: 'https://13yashkundu.github.io/weatherZ-web/',
+      liveUrl: 'https://yshkundu.github.io/weatherZ-web/',
       liveLabel: 'Live Demo',
-      githubUrl: 'https://github.com/13yashkundu/weatherZ-web'
+      githubUrl: 'https://github.com/yshKundu/weatherZ-web'
     },
     rajnibhasin: {
       title: 'Rajni Bhasin',
